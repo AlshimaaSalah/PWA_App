@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="manifest" href="manifest.json" />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="icon"
+      href="images/icons/web-app-manifest-192x192.png"
+      type="image/png"
+    />
+    <meta name="theme-color" content="#6366f1" />
+    <meta name="description" content="ZaqApp is a simple PWA." />
+    <title>ZaqApp - Home</title>
+  </head>
+  <body>
+    <nav class="app-bar">
+      <div class="container">
+        <div class="logo">MyApp</div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </div>
+    </nav>
+
+    <div
+      id="offlineBanner"
+      style="
+        display: none;
+        background: red;
+        color: white;
+        text-align: center;
+        padding: 10px;
+      "
+    >
+      You are currently offline.
+    </div>
+
+    <main>
+      <section class="hero">
+        <h1>Welcome to MyApp</h1>
+        <p>this is a PWA testing app.</p>
+      </section>
+      <section class="container" style="margin-top: 2rem">
+        <h2>Select a Post</h2>
+
+        <select id="postDropdown">
+          <option value="">Choose a post</option>
+        </select>
+
+        <div
+          id="postContent"
+          style="margin-top: 1rem; border: 1px solid #ccc; padding: 1rem"
+        ></div>
+      </section>
+    </main>
+
+    <footer>
+      <p>© 2025 MyApp. All rights reserved.</p>
+    </footer>
+    <script src="app.js"></script>
+  </body>
+</html>
